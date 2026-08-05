@@ -1,0 +1,25 @@
+{
+  "type": "panel",
+  "name": "Alibaba SLS Dashboard",
+  "id": "alibaba-sls-dashboard",
+  "info": {
+    "description": "Embed Alibaba Cloud SLS dashboards in Grafana",
+    "author": {
+      "name": "Custom Plugin",
+      "url": ""
+    },
+    "keywords": ["panel", "alibaba", "sls", "dashboard"],
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "links": [],
+    "screenshots": [],
+    "version": "1.0.0",
+    "updated": "2023-05-01"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=9.0.0",
+    "plugins": []
+  }
+} 
